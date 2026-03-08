@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Generated Tweets</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Generated Tweets</h1>
+
+<!-- Brand Voice Summary -->
+
+<div class="summary-box">
+
+<h3>Brand Voice Summary</h3>
+
+<pre>{{ result.split("Tweets:")[0] }}</pre>
+
+</div>
+
+
+<h3>Generated Tweet Ideas</h3>
+
+
+<div class="tweets-container">
+
+{% set tweets = result.split("Tweets:")[1].split("\n") %}
+
+{% for tweet in tweets %}
+{% if tweet.strip() %}
+
+<div class="tweet-card">
+
+<!-- Header -->
+
+<div class="tweet-header">
+<strong>{{brand}}</strong>
+<span class="handle">@{{brand|lower}}</span>
+</div>
+
+
+<!-- Tweet Content -->
+
+<div class="tweet-content">
+
+<p class="tweet-text" id="tweet{{loop.index}}">
+{{tweet}}
+</p>
+
+<button class="copy-btn" onclick="copyTweet('tweet{{loop.index}}')">
+Copy
+</button>
+
+</div>
+
+
+<!-- Tweet Actions -->
+
+<div class="tweet-actions">
+
+<span class="icon">❤️</span>
+<span class="icon">🔁</span>
+<span class="icon">💬</span>
+
+</div>
+
+</div>
+
+{% endif %}
+{% endfor %}
+
+</div>
+
+
+<a class="back-btn" href="/">Generate Again</a>
+
+</div>
+
+
+<!-- Copy Script -->
+
+<script>
+
+function copyTweet(id){
+
+let text=document.getElementById(id).innerText;
+
+navigator.clipboard.writeText(text);
+
+let popup=document.createElement("div");
+
+popup.innerText="Copied!";
+popup.className="copy-popup";
+
+document.body.appendChild(popup);
+
+setTimeout(function(){
+popup.remove();
+},1500);
+
+}
+
+</script>
+
+</body>
+</html>

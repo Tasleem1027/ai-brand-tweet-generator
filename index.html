@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Tweet Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Brand Tweet Generator</h1>
+
+<p>Generate 10 on-brand tweets using AI-style brand voice analysis</p>
+
+<form action="/generate" method="POST">
+
+<label>Brand Name</label>
+<input type="text" name="brand" placeholder="Nike">
+
+<label>Industry / Category</label>
+<input type="text" name="industry" placeholder="Sportswear">
+
+<label>Campaign Objective</label>
+
+<select name="objective">
+<option>Engagement</option>
+<option>Promotion</option>
+<option>Awareness</option>
+</select>
+
+<label>Product Description</label>
+
+<textarea name="product" placeholder="Describe the brand product or service"></textarea>
+
+<button type="submit">Generate Tweets</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

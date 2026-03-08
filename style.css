@@ -1,0 +1,210 @@
+/* ---------- PAGE ---------- */
+
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+margin:0;
+padding:0;
+}
+
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.container{
+width:70%;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:40px;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+
+/* ---------- HEADINGS ---------- */
+
+h1{
+text-align:center;
+}
+
+
+/* ---------- FORM ---------- */
+
+label{
+font-weight:bold;
+}
+
+input, textarea, select{
+width:100%;
+padding:10px;
+margin-top:6px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+
+/* ---------- GENERATE BUTTON ---------- */
+
+button{
+background:#007BFF;
+color:white;
+padding:12px;
+border:none;
+width:100%;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+
+/* ---------- BRAND SUMMARY ---------- */
+
+.summary-box{
+background:#f1f3f5;
+padding:20px;
+border-radius:8px;
+margin-bottom:30px;
+}
+
+
+/* ---------- TWEETS CONTAINER ---------- */
+
+.tweets-container{
+display:grid;
+gap:18px;
+}
+
+
+/* ---------- TWEET CARD ---------- */
+
+.tweet-card{
+background:white;
+border:1px solid #e1e8ed;
+border-radius:12px;
+padding:16px;
+transition:0.2s;
+}
+
+.tweet-card:hover{
+transform:translateY(-2px);
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+/* ---------- TWEET HEADER ---------- */
+
+.tweet-header{
+font-size:14px;
+margin-bottom:6px;
+}
+
+.handle{
+color:#657786;
+margin-left:8px;
+}
+
+
+/* ---------- TWEET CONTENT ---------- */
+
+.tweet-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+}
+
+.tweet-text{
+font-size:15px;
+margin-bottom:12px;
+flex:1;
+}
+
+
+/* ---------- TWEET ACTIONS ---------- */
+
+.tweet-actions{
+display:flex;
+gap:15px;
+}
+
+
+/* ---------- COPY BUTTON ---------- */
+
+.copy-btn{
+background:#1d74e7;
+color:white;
+border:none;
+padding:6px 14px;
+border-radius:6px;
+cursor:pointer;
+font-size:13px;
+
+width:auto;           /* FIXES FULL WIDTH ISSUE */
+flex-shrink:0;
+white-space:nowrap;
+}
+
+.copy-btn:hover{
+background:#155bb5;
+}
+
+
+/* ---------- POPUP MESSAGE ---------- */
+
+.copy-popup{
+
+position:fixed;
+bottom:30px;
+right:30px;
+
+background:#1d74e7;
+color:white;
+
+padding:10px 18px;
+border-radius:8px;
+
+font-size:14px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+animation:popupAnim 0.3s ease;
+
+}
+
+
+/* ---------- POPUP ANIMATION ---------- */
+
+@keyframes popupAnim{
+
+0%{
+transform:translateY(20px);
+opacity:0;
+}
+
+100%{
+transform:translateY(0);
+opacity:1;
+}
+
+}
+
+
+/* ---------- BACK BUTTON ---------- */
+
+.back-btn{
+display:block;
+margin-top:30px;
+text-align:center;
+color:#007BFF;
+font-weight:bold;
+text-decoration:none;
+}
+
+.back-btn:hover{
+text-decoration:underline;
+}
